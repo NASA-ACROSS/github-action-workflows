@@ -43,7 +43,7 @@ jobs:
 
       - name: Format Check (Python)
         if: inputs.runtime == 'python'
-        uses: NASA-ACROSS/github-action-python-checks@v1.0.3
+        uses: NASA-ACROSS/github-action-python-checks@use-updated-py-setup
         with:
           check-type: format
           changed-files: ${{ inputs.format-changed-files }}
